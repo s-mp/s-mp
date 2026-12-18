@@ -3,6 +3,12 @@
   <img src="./assets/header.svg" width="100%" alt="s-mp — DevOps, cloud infrastructure and automation">
 </picture>
 
+<!-- projects:start -->
+
+<!-- projects:end -->
+
+## DevOps examples
+
 <p align="center">
 <a href="https://github.com/s-mp/troubleshoot-kubernetes-like-a-pro"><picture>
   <source media="(max-width: 650px), (min-width: 768px) and (max-width: 995px)" srcset="https://raw.githubusercontent.com/s-mp/s-mp/main/assets/kubernetes.svg" width="100%">
@@ -36,4 +42,13 @@
 
 These examples are forked from [vellankikoti](https://github.com/vellankikoti/troubleshoot-kubernetes-like-a-pro), [Jeff Geerling](https://github.com/geerlingguy/ansible-for-devops) and [AWS Samples](https://github.com/aws-samples/amazon-textract-serverless-large-scale-document-processing).
 
-<img src="./assets/activity.svg" width="100%" alt="A snake travels across my public GitHub contribution calendar.">
+## GitHub activity
+
+<!-- activity:start -->
+<picture>
+  <source media="(max-width: 650px), (min-width: 768px) and (max-width: 995px)" srcset="https://raw.githubusercontent.com/s-mp/s-mp/main/assets/activity-mini.svg">
+  <img src="./assets/activity.svg" width="100%" alt="332 contributions across 100 days in the past year. 137 contributions in the last 30 days.">
+</picture>
+
+<sub>Past 365 days through 18 Dec 2026 · [Public repositories](https://github.com/s-mp?tab=repositories)</sub>
+<!-- activity:end -->
