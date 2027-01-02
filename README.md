@@ -47,8 +47,8 @@ These examples are forked from [vellankikoti](https://github.com/vellankikoti/tr
 <!-- activity:start -->
 <picture>
   <source media="(max-width: 650px), (min-width: 768px) and (max-width: 995px)" srcset="https://raw.githubusercontent.com/s-mp/s-mp/main/assets/activity-mini.svg">
-  <img src="./assets/activity.svg" width="100%" alt="383 contributions across 114 days in the past year. 119 contributions in the last 30 days.">
+  <img src="./assets/activity.svg" width="100%" alt="384 contributions across 115 days in the past year. 119 contributions in the last 30 days.">
 </picture>
 
-<sub>Past 365 days through 01 Jan 2027 · [Public repositories](https://github.com/s-mp?tab=repositories)</sub>
+<sub>Past 365 days through 02 Jan 2027 · [Public repositories](https://github.com/s-mp?tab=repositories)</sub>
 <!-- activity:end -->
